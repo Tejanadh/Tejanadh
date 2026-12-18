@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07080c"/>
+      <stop offset="55%" stop-color="#0b0d14"/>
+      <stop offset="100%" stop-color="#090c12"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9945FF"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#14F195"/>
+    </linearGradient>
+    <radialGradient id="glowL" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 90) rotate(25) scale(420 220)">
+      <stop offset="0%" stop-color="#9945FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#9945FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowR" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1030 250) rotate(-15) scale(380 200)">
+      <stop offset="0%" stop-color="#14F195" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#14F195" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="320" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base -->
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <rect width="1200" height="320" fill="url(#glowL)"/>
+    <rect width="1200" height="320" fill="url(#glowR)"/>
+
+    <!-- Top accent hair-line -->
+    <rect x="0" y="0" width="1200" height="2.5" fill="url(#accent)"/>
+
+    <!-- Terminal top bar -->
+    <circle cx="38" cy="34" r="5" fill="#27272a"/>
+    <circle cx="56" cy="34" r="5" fill="#27272a"/>
+    <circle cx="74" cy="34" r="5" fill="#27272a"/>
+    <text x="98" y="38" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="0.6">tejanadh@mainnet:~/research</text>
+
+    <!-- Live status pill top right -->
+    <rect x="938" y="20" width="224" height="28" rx="14" fill="#14F195" fill-opacity="0.08" stroke="#14F195" stroke-opacity="0.35" stroke-width="1"/>
+    <circle cx="958" cy="34" r="4" fill="#14F195"/>
+    <text x="972" y="38" fill="#14F195" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.8">OPEN TO REMOTE ROLES</text>
+
+    <!-- Subtle divider -->
+    <line x1="28" y1="62" x2="1172" y2="62" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+
+    <!-- Left main title block -->
+    <text x="48" y="138" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2">TEJA NADH</text>
+
+    <text x="50" y="176" fill="url(#accent)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17" font-weight="600" letter-spacing="1.8">PROTOCOL ENGINEER  //  SECURITY RESEARCHER</text>
+
+    <text x="50" y="214" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16">Building DeFi & ZK systems on Solana. Breaking live contracts with mainnet-fork PoCs.</text>
+
+    <!-- Bottom stack pills -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">
+      <rect x="50" y="246" width="68" height="28" rx="6" fill="#18181b" stroke="#27272a"/>
+      <text x="84" y="264" text-anchor="middle" fill="#e4e4e7">RUST</text>
+
+      <rect x="128" y="246" width="84" height="28" rx="6" fill="#18181b" stroke="#27272a"/>
+      <text x="170" y="264" text-anchor="middle" fill="#e4e4e7">ANCHOR</text>
+
+      <rect x="222" y="246" width="96" height="28" rx="6" fill="#18181b" stroke="#27272a"/>
+      <text x="270" y="264" text-anchor="middle" fill="#e4e4e7">SOLIDITY</text>
+
+      <rect x="328" y="246" width="92" height="28" rx="6" fill="#18181b" stroke="#27272a"/>
+      <text x="374" y="264" text-anchor="middle" fill="#e4e4e7">FOUNDRY</text>
+
+      <rect x="430" y="246" width="112" height="28" rx="6" fill="#18181b" stroke="#27272a"/>
+      <text x="486" y="264" text-anchor="middle" fill="#e4e4e7">TYPESCRIPT</text>
+
+      <rect x="552" y="246" width="84" height="28" rx="6" fill="#18181b" stroke="#27272a"/>
+      <text x="594" y="264" text-anchor="middle" fill="#e4e4e7">PYTHON</text>
+
+      <rect x="646" y="246" width="54" height="28" rx="6" fill="#18181b" stroke="#27272a"/>
+      <text x="673" y="264" text-anchor="middle" fill="#e4e4e7">GO</text>
+    </g>
+
+    <!-- Right telemetry panel -->
+    <rect x="810" y="92" width="342" height="184" rx="10" fill="#0d1018" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.10"/>
+    <text x="832" y="120" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.4">$ cat ./profile.toml</text>
+    <line x1="832" y1="132" x2="1130" y2="132" stroke="#ffffff" stroke-opacity="0.06"/>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">
+      <text x="832" y="158" fill="#71717a">chains</text>
+      <text x="920" y="158" fill="#e4e4e7">= ["Solana", "Ethereum"]</text>
+
+      <text x="832" y="186" fill="#71717a">shipped</text>
+      <text x="920" y="186" fill="#14F195">= "EquiRoute, Ciphra"</text>
+
+      <text x="832" y="214" fill="#71717a">credited</text>
+      <text x="920" y="214" fill="#c084fc">= "Parad0x High GHSA"</text>
+
+      <text x="832" y="242" fill="#71717a">solana</text>
+      <text x="920" y="242" fill="#38bdf8">= "Neodyme 5/5"</text>
+    </g>
+
+    <!-- Outer subtle border -->
+    <rect x="0.5" y="0.5" width="1199" height="319" rx="13.5" stroke="#ffffff" stroke-opacity="0.10" fill="none"/>
+  </g>
+</svg>
