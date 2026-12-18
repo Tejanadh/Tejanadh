@@ -1,4 +1,4 @@
-# Hey, I'm Teja 👋
+# Teja Nadh
 
 **Solana & EVM Engineer** · **Smart Contract Security** · **ZK & DeFi**
 
